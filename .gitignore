@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Next.js / Vercel
+.next/
+out/
+.vercel/
+next-env.d.ts
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Local data / sample PDFs / logs
+data/pdfs/*.pdf
+logs/
+*.log
+.DS_Store
+Thumbs.db
