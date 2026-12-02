@@ -1,0 +1,6 @@
+docling>=2.15.0
+qdrant-client>=1.13.0
+fastembed>=0.5.0
+httpx>=0.28.0
+python-dotenv>=1.0.1
+pytest>=8.3.0
